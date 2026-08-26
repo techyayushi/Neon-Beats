@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Beats</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="background">
+        <div class="orb orb-one"></div>
+        <div class="orb orb-two"></div>
+        <div class="orb orb-three"></div>
+    </div>
+
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-headphones"></i>
+            NEON<span>BEATS</span>
+        </div>
+
+        <div class="header-controls">
+            <button class="icon-btn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <button class="icon-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="player">
+
+            <div class="now-playing">
+                <p>NOW PLAYING</p>
+                <h1 id="song-title">Midnight Pulse</h1>
+                <h3 id="artist">Neon Dreams</h3>
+            </div>
+
+            <div class="vinyl-area">
+
+                <div class="glow-ring"></div>
+
+                <div class="vinyl" id="vinyl">
+
+                    <div class="vinyl-lines"></div>
+
+                    <div class="vinyl-center">
+                        <div class="vinyl-label">
+                            <span>NB</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="visualizer" id="visualizer">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <div class="progress-section">
+
+                <div class="time">
+                    <span id="current-time">0:00</span>
+                    <span id="duration">3:42</span>
+                </div>
+
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                    <div class="progress-dot" id="progress-dot"></div>
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button class="control-btn">
+                    <i class="fa-solid fa-shuffle"></i>
+                </button>
+
+                <button class="control-btn big-control" id="prev-btn"> 
+                    <i class="fa-solid fa-backward-step"></i> 
+                </button>
+
+                <button class="play-btn" id="play-btn">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button class="control-btn big-control" id="next-btn"> 
+                    <i class="fa-solid fa-forward-step"></i> 
+                </button>
+
+                <button class="control-btn">
+                    <i class="fa-solid fa-repeat"></i>
+                </button>
+
+            </div>
+
+            <div class="volume-section">
+
+                <i class="fa-solid fa-volume-low"></i>
+
+                <div class="volume-bar">
+                    <div class="volume-progress"></div>
+                </div>
+
+                <i class="fa-solid fa-volume-high"></i>
+
+            </div>
+
+        </section>
+
+        <aside class="playlist">
+
+            <div class="playlist-header">
+                <h2>PLAYLIST</h2>
+                <span>03 TRACKS</span>
+            </div>
+
+            <div class="track active">
+                <div class="track-number">01</div>
+
+                <div class="track-image">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+
+                <div class="track-info">
+                    <h3>Raabta</h3>
+                    <p>Bollywood</p>
+                </div>
+
+                <div class="track-duration">3:42</div>
+
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+
+            <div class="track">
+
+                <div class="track-number">02</div>
+
+                <div class="track-image pink">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+
+                <div class="track-info">
+                    <h3>Sanorita</h3>
+                    <p>Cyber Soul</p>
+                </div>
+
+                <div class="track-duration">4:18</div>
+
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+
+            <div class="track">
+
+                <div class="track-number">03</div>
+
+                <div class="track-image blue">
+                    <i class="fa-solid fa-star"></i>
+                </div>
+
+                <div class="track-info">
+                    <h3>Sparrow Beat</h3>
+                    <p>Vibe</p>
+                </div>
+
+                <div class="track-duration">3:56</div>
+
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+
+            <div class="playlist-footer">
+                <button>
+                    <i class="fa-solid fa-plus"></i>
+                    ADD TRACK
+                </button>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <div class="particles">
+
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
